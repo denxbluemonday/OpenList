@@ -115,6 +115,47 @@ Thank you for your support and understanding of the OpenList project.
 - [x] Copy files between two storage
 - [x] Multi-thread downloading acceleration for single-thread download/stream
 
+## 🧩 Why This Fork & How to Support
+
+**OpenList** excels as a unified cloud storage gateway—this fork takes that vision further by implementing **extra storage drivers** so you can connect more cloud providers without waiting for upstream support.
+
+---
+
+### ☕ Support This Project
+
+Developing, testing, and maintaining third-party storage drivers—along with keeping up with upstream merges and automated builds—takes continuous time and resources. 
+
+If these additional drivers save you time or power your self-hosted setup, consider supporting the development of this fork:
+
+| Platform | Best For | Link |
+| :--- | :--- | :--- |
+| **Saweria** | Indonesia (QRIS, GoPay, OVO, DANA) | [![Saweria](https://img.shields.io/badge/Support_via-Saweria-F7941D?style=flat-square&logo=buy-me-a-coffee&logoColor=white)](https://saweria.co/DenxBluemonday) |
+| **Trakteer** | Indonesia (QRIS, E-Wallet, Bank Transfer) | [![Trakteer](https://img.shields.io/badge/Support_via-Trakteer-BE1E2D?style=flat-square&logo=ko-fi&logoColor=white)](https://trakteer.id/DenxBluemonday) |
+| **Ko-fi** | International (PayPal, Credit/Debit Card) | [![Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/DenxBluemonday) |
+
+### 📦 Custom Storage Drivers Included
+
+* **Box** — Read-Write Supported.
+* **IceDrive** — Read-Write Supported.
+* **Internet Archive** — Read-Only Supported.
+* **Koofr** — Read-Write Supported.
+* **Mega V2** — Read-Write Supported.
+* **pCloud V2** — Read-Write Supported.
+* **Proton Drive V2** — Read-Write Supported.
+* **CryptFiles** — Read-Write (E2EE); write operations need a write-scoped API token.
+* **DataVaults** — Read-Write; no delete, no folder move and no move back to root.
+* **FileKeeper** — Read-Write; no delete, no native copy and no move back to root.
+* **Filester** — Read-Write; no rename and no native copy.
+* **Fastt** — Read-Write; downloads resolved from the file page, tus upload, optional website session for mkdir/move/rename/folder delete; no copy.
+* **IceyFile** — Read-Write; uploads are blocked server-side by a Cloudflare challenge, and items cannot be moved or copied into the account root.
+* **Mocha** — Read-Write; no copy.
+* **Patrins** — Read-Write; files with Cloudflare Turnstile enabled cannot be downloaded.
+* **Pixeldrain** — Read-Write; flat file listing (no folders); no create, move, rename or copy.
+* **RemoteUrlTree** — Read-Only Supported.
+* **Streamtape** — Read-Write; downloads are IP-bound and relayed by the native proxy (or delegated to `down_proxy_url`); provider-broken folder rename/delete and no copy.
+* **Udrop** — Read-Write; the provider copy endpoint is broken and moves into the account root are unsupported.
+* More coming soon....
+
 ## Document
 
 - 📘 [Docs](https://doc.oplist.org)
