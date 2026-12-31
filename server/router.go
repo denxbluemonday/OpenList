@@ -318,6 +318,10 @@ func _fs(g *gin.RouterGroup) {
 	multipart.GET("/status", handles.MultipartStatus)
 	multipart.POST("/abort", handles.MultipartAbort)
 	g.POST("/link", middlewares.AuthAdmin, handles.Link)
+	// ProtonDrive V2 encrypted block manifest for trusted proxy nodes (admin token).
+	g.Any("/proton/blocks", middlewares.AuthAdmin, handles.FsProtonBlocks)
+	// CryptFiles chunk manifest (layout + presigned chunk URLs) for trusted proxy nodes (admin token).
+	g.Any("/cryptfiles/chunks", middlewares.AuthAdmin, handles.FsCryptfilesChunks)
 	// g.POST("/add_aria2", handles.AddOfflineDownload)
 	// g.POST("/add_qbit", handles.AddQbittorrent)
 	// g.POST("/add_transmission", handles.SetTransmission)
